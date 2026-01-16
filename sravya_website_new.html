@@ -1,0 +1,131 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bollineni Sravya — CSE Student</title>
+  <style>
+    :root{
+      --primary:#6C63FF;
+      --accent:#6EC6FF;
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f7f7ff;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:linear-gradient(180deg, #ffffff 0%, #fbfbff 100%);color:#111}
+    .container{max-width:900px;margin:36px auto;padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:130px;height:130px;border-radius:20px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(108,99,255,0.12)}
+    .avatar svg{width:86px;height:86px}
+    h1{margin:0;font-size:28px}
+    .subtitle{color:var(--muted);margin-top:6px}
+    .hero{display:flex;flex-direction:column;gap:12px;padding:18px 0;border-bottom:1px solid #eee}
+    .about, .skills, .edu, .hobbies, .contact{margin-top:22px;padding:18px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(108,99,255,0.04), rgba(110,198,255,0.02));}
+    .two-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    ul{margin:8px 0 0 18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--primary);color:white;text-decoration:none;font-weight:600;margin-top:10px}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+    @media(max-width:720px){
+      .two-cols{grid-template-columns:1fr}
+      header{flex-direction:row}
+      .avatar{width:110px;height:110px}
+    }
+    .contact-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .chip{padding:8px 12px;border-radius:999px;background:rgba(0,0,0,0.04);font-weight:600}
+    .skill-pill{display:inline-block;padding:6px 10px;margin:6px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,0.06)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div style="display:flex;gap:18px;align-items:center">
+        <div class="avatar" aria-hidden="true">
+          <!-- simple SVG avatar -->
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="avatar">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#6C63FF"/>
+                <stop offset="1" stop-color="#6EC6FF"/>
+              </linearGradient>
+            </defs>
+            <rect width="100" height="100" rx="20" fill="url(#g)"/>
+            <circle cx="50" cy="36" r="16" fill="#fff" />
+            <path d="M25 78c6-12 22-14 25-14s19 2 25 14" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Hi, I’m <strong>Bollineni Sravya</strong></h1>
+          <div class="subtitle">Computer Science &amp; Engineering Student — Beginner in Python &amp; C</div>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <p style="margin:14px 0 0;max-width:760px;color:var(--muted)">
+        I’m a passionate CSE student taking my first steps into programming. Currently learning <strong>Python</strong> and <strong>C</strong>. I enjoy solving problems, building a strong foundation, and exploring fields like software development and AI.
+      </p>
+    </header>
+
+    <section class="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a first-year B.Tech student in Computer Science and Engineering. I love learning through practice, and I’m dedicated to improving my coding skills. Outside studies, I play <strong>basketball</strong> and enjoy <strong>singing</strong> — activities that keep me energetic and creative.
+      </p>
+    </section>
+
+    <div class="two-cols" style="margin-top:18px">
+      <section class="skills">
+        <h3>Skills</h3>
+        <div style="margin-top:8px">
+          <div><strong>Technical (beginner)</strong></div>
+          <div style="margin-top:8px">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C Programming</span>
+            <span class="skill-pill">Problem Solving</span>
+            <span class="skill-pill">Logical Thinking</span>
+          </div>
+
+          <div style="margin-top:12px"><strong>Personal</strong></div>
+          <div style="margin-top:8px">
+            <span class="skill-pill">Fast Learner</span>
+            <span class="skill-pill">Team Player</span>
+            <span class="skill-pill">Good Communication</span>
+            <span class="skill-pill">Creative Mindset</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="edu">
+        <h3>Education</h3>
+        <p><strong>B.Tech — Computer Science and Engineering</strong><br>Currently pursuing (First Year)</p>
+
+        <h4 style="margin-top:12px">Interests & Hobbies</h4>
+        <ul>
+          <li>Basketball</li>
+          <li>Singing</li>
+          <li>Learning programming</li>
+          <li>Exploring new technologies</li>
+        </ul>
+      </section>
+    </div>
+
+    <section style="margin-top:18px" class="hobbies">
+      <h3>Projects / What I'm learning</h3>
+      <p>I have just started with Python and C — currently practicing basic programs, problem solving on coding platforms, and working on small exercises to build fundamentals. Soon I'll add mini-projects here like a simple calculator app and small scripts.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contact Me</h3>
+      <p>Feel free to reach out — for collaboration, study groups, or to connect!</p>
+      <div class="contact-row">
+        <div class="chip">Email: bshravya2007@gmail.com</div>
+        <div class="chip">Location: India</div>
+      </div>
+      
+    </section>
+
+    
+  </div>
+</body>
+</html>
